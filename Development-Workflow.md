@@ -19,5 +19,9 @@ scope and description. The type and description are mandatory, while the scope i
 
 Resources used: https://www.conventionalcommits.org/en/v1.0.0/
 
+# Branch Naming Convention
+
+{sprint_number-developer_name-issue_title}
+
 # Software Version
 Unity <tbd>
