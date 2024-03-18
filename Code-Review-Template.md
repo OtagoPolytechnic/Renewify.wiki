@@ -2,7 +2,7 @@
 # Code Review
 
 ## Functional Requirements
-_Is the application fit for purpose? Does it meet the the user’s requirements and properly address the issue?_  
+_Is the application fit for purpose? Does it meet the user’s requirements and properly address the issue?_  
 
  - (EnterTextHere)
 
