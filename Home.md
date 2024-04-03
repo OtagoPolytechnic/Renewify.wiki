@@ -1,5 +1,4 @@
-
-# Untitled Power Game Wiki Index
+# Untitled Clean Power Game Wiki Index
 
 ## Sprint Planning, Reviews, and Retrospectives
 
