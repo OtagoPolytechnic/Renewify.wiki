@@ -22,7 +22,7 @@
 
 </details>
 
-## Patch Notes
+## Patches
 </details>
 
 <details closed>
