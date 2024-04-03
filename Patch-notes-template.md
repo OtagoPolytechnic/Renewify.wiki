@@ -1,19 +1,17 @@
 Changelog
 -
-- (TBD)
-
-Added files for upcoming features
--
-- (TBD)
+- ADD: (TBD)
+- CHANGE: (TBD)
+- REMOVE: (TBD)
 
 Bug fixes
 -
-- (TBD)
+- FIX: (TBD)
 
 Known bugs
 - 
-- (TBD)
+- BUG: (TBD)
 
 Background Improvements
 -
-- (TBD)
+- IMPROVE: (TBD)
