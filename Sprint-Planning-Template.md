@@ -5,13 +5,13 @@ TBD
 ## Issues
 | Description                   | Story Points | Issue link           |
 |-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | [TBD](../issues/TBD) |
+| TBD                           | TBD          | #TBD |
 
 
 ## Bugs
 | Description                   | Story Points | Issue link           |
 |-------------------------------|--------------|----------------------|
-| TBD                           | TBD          | [TBD](../issues/TBD) |
+| TBD                           | TBD          | #TBD |
 
 
 ## Velocity
@@ -30,13 +30,13 @@ TBD
 ## Assignments
 
 #### Chase
-- TBD
+- #TBD
 
 #### Liam
-- TBD
+- #TBD
 
 #### Carlson
-- TBD
+- #TBD
 
 #### Palin
-- TBD
+- #TBD
