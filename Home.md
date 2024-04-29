@@ -51,6 +51,12 @@
 
 </details>
 
+<summary> v1.2.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/releases/tag/v1.2.0)
+* [Discussion](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/72)
+
+</details>
 
 ## Templates and Guidelines
 
