@@ -51,6 +51,7 @@
 
 </details>
 
+<details closed>
 <summary> v1.2.0 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/releases/tag/v1.2.0)
