@@ -1,4 +1,4 @@
-# Untitled Clean Power Game Wiki Index
+# Renewify Wiki Index
 
 ## Sprint Planning, Reviews, and Retrospectives
 
