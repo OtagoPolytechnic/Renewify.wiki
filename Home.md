@@ -28,6 +28,22 @@
 <summary> Sprint 3 </summary>
 
 * [Planning](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/57)
+* [Review](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/75)
+
+</details>
+
+<details closed>
+<summary> Sprint 4 </summary>
+
+* [Planning](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/80)
+* [Review](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/93)
+
+</details>
+
+<details closed>
+<summary> Sprint 5 </summary>
+
+* [Planning](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/92)
 
 </details>
 
@@ -56,6 +72,13 @@
 
 * [Release](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/releases/tag/v1.2.0)
 * [Discussion](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/discussions/72)
+
+</details>
+
+<details closed>
+<summary> v1.3.0 </summary>
+
+*[Release](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/releases/tag/v1.3.0)
 
 </details>
 
