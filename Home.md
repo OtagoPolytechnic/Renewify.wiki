@@ -82,6 +82,14 @@
 
 </details>
 
+<details closed>
+<summary> v1.4.0 </summary>
+
+*[Release](https://github.com/OtagoPolytechnic/forth-street-studios-s1-24-team-1/releases/tag/v1.4.0)
+
+</details>
+
+
 ## Templates and Guidelines
 
 * [Code Review Template](Code-Review-Template)
